@@ -1,0 +1,6 @@
+{
+  "name": "Amader 2027 — New Year Letter",
+  "description": "A time-locked romantic New Year 2027 letter, photo memory slideshow, and soothing music experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
